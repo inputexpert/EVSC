@@ -1,13 +1,12 @@
-# Week 1: Core Principles and Safety Architecture
+# 01: Baseline Truth and Safety Definitions
 
-This module introduces the fundamental principles of the EVSC framework. We will establish the baseline truth for safety, logical transparency, and efficiency in design.
+## Core Philosophy
+In human-device interaction, the baseline truth is defined by the absolute reduction of cognitive load. Safety is not an additive feature; it is the absence of unnecessary friction.
 
-## Learning Objectives
-* Understand the core philosophy of first-principles thinking in safety engineering.
-* Identify key metrics for efficiency-focused design.
-* Establish protocols for logical transparency in documentation.
+## Foundational Axioms
+* The home row must be the primary axis for all interactions.
+* Latency in feedback loops must be minimized to support real-time cognitive alignment.
+* System transparency is the primary driver of trust.
 
-## Schedule
-* **Day 1-2**: Baseline Truth and Safety Definitions.
-* **Day 3-4**: Efficiency Design Metrics.
-* **Day 5**: Practical Application and Documentation Standards.
+## Verification Method
+All design choices must be tested against the "first principles" of efficiency and error reduction.
